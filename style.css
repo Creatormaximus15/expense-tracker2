@@ -1,0 +1,95 @@
+*{
+    margin: 0%;
+    padding:0%;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+body{
+    background-color: black;
+    color: white;
+    justify-items: center;
+    align-content: center;
+    height: 100vh;
+}
+.container{
+    background-color: #e6e1e1;
+    color: black;
+    padding: 20px;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(red, green, blue, alpha);
+}
+h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.balance{
+    text-align: center;
+    background: #0095dd;
+    color: #00060b;
+    border-radius: 8px;
+    padding-top: 5px;
+}
+.balance h1{
+    margin: 0%;
+    font-size: 2.5rem;
+}
+.incomeexpense{
+    display: flex;
+    justify-content: space-between;
+    margin: 0%;
+}
+.income,.Expense{
+    flex: 1;
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+.money_plus{
+    color: green;
+    font-weight: bold;
+}
+.money_minus{
+    color: red;
+    font-weight:lighter;
+}
+.list{
+    list-style: none;
+    padding: 0;
+    max-height: 120px;
+    overflow-y: auto;
+}
+.list li{
+    background-color: #d6cece;
+    margin:10px;
+    padding: 10px;
+    border-right: 5px solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.formcontol{
+    margin-bottom: 10px;
+}
+.formcontol label{
+    display: block;
+    margin-bottom: 5px;
+}
+.formcontol input{
+    width: 100%;
+    padding: 8px;
+    border:1px solid #ccc ;
+    border-radius: 4px;
+}
+.btn{
+    width: 100%;
+    padding: 10px;
+    background-color: #0095dd;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1.5rem;
+    border-radius: 4px;
+}
+.btn:hover{
+    background-color: #011a27;
+}
